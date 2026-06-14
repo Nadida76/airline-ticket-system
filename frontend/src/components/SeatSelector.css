@@ -1,0 +1,230 @@
+.seat-selector {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.seat-selector h3 {
+  margin-top: 0;
+  margin-bottom: 5px;
+  color: #333;
+}
+
+.seat-info {
+  color: #666;
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+}
+
+.seat-map {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  overflow-x: auto;
+  border: 1px solid #e0e0e0;
+}
+
+.cockpit {
+  text-align: center;
+  padding: 12px;
+  margin-bottom: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.seat-row {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 15px;
+}
+
+.row-number {
+  width: 35px;
+  font-weight: bold;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.seats-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.seat {
+  width: 55px;
+  height: 55px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-weight: 500;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  position: relative;
+}
+
+.seat.available {
+  background: #28a745;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.seat.available:hover {
+  background: #218838;
+  transform: scale(1.05);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.seat.selected {
+  background: #007bff;
+  color: white;
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #007bff;
+  transform: scale(1.02);
+}
+
+.seat.occupied {
+  background: #dc3545;
+  color: white;
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.seat.hovered {
+  transform: scale(1.05);
+  box-shadow: 0 0 0 2px #fff, 0 0 0 4px #ffc107;
+}
+
+.seat-label {
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.seat-price {
+  font-size: 9px;
+  opacity: 0.9;
+}
+
+/* Типы мест */
+.seat-type-window {
+  position: relative;
+}
+
+.seat-type-window::before {
+  content: "🪟";
+  position: absolute;
+  font-size: 12px;
+  top: -5px;
+  right: -5px;
+  opacity: 0.8;
+}
+
+.seat-type-aisle {
+  margin-right: 15px;
+}
+
+.exits {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  padding: 10px;
+  background: #ffc107;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 12px;
+}
+
+.exit {
+  color: #856404;
+  font-size: 11px;
+  font-weight: normal;
+}
+
+.seat-legend {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  padding: 12px;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+}
+
+.legend-color {
+  width: 24px;
+  height: 24px;
+  border-radius: 5px;
+}
+
+.legend-color.available { background: #28a745; }
+.legend-color.selected { background: #007bff; }
+.legend-color.occupied { background: #dc3545; }
+.legend-color.window { background: #28a745; position: relative; }
+.legend-color.window::after { content: "🪟"; font-size: 10px; position: absolute; right: 2px; bottom: 2px; }
+.legend-color.aisle { background: #28a745; margin-right: 15px; }
+.legend-color.middle { background: #28a745; }
+
+.selected-info {
+  text-align: center;
+  padding: 12px;
+  background: #e3f2fd;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.selected-info strong {
+  color: #007bff;
+  font-size: 16px;
+}
+
+.seat-price-info {
+  color: #28a745;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+@media (max-width: 768px) {
+  .seat {
+    width: 45px;
+    height: 45px;
+    font-size: 9px;
+  }
+  
+  .seat-label {
+    font-size: 10px;
+  }
+  
+  .seat-price {
+    font-size: 8px;
+  }
+  
+  .seat-legend {
+    gap: 10px;
+  }
+  
+  .legend-item {
+    font-size: 10px;
+  }
+}

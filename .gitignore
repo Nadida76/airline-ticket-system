@@ -1,0 +1,23 @@
+# Node / React
+node_modules/
+dist/
+build/
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Ambiente e senhas
+.env
+.env.local
+beackup/
+
+# IDE
+.idea/
+.vscode/
+
+# Sistema
+.DS_Store
+Thumbs.db

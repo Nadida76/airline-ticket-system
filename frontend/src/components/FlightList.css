@@ -1,0 +1,110 @@
+.flight-list {
+  margin: 20px 0;
+}
+
+.flight-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.flight-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.flight-card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transform: translateY(-2px);
+}
+
+.flight-card.selected {
+  border-color: #007bff;
+  background: #f0f8ff;
+  box-shadow: 0 2px 12px rgba(0,123,255,0.2);
+}
+
+.flight-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #eee;
+}
+
+.flight-number {
+  font-weight: bold;
+  font-size: 18px;
+  color: #007bff;
+}
+
+.airline-name {
+  color: #666;
+  font-size: 14px;
+}
+
+.flight-route {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.departure, .arrival {
+  flex: 1;
+  text-align: center;
+}
+
+.time {
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.city {
+  font-size: 14px;
+  color: #666;
+}
+
+.arrow {
+  font-size: 20px;
+  color: #999;
+  margin: 0 10px;
+}
+
+.flight-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: bold;
+  color: #28a745;
+}
+
+.seats {
+  color: #666;
+  font-size: 14px;
+}
+
+.class-info {
+  margin-top: 8px;
+  font-size: 12px;
+  color: #888;
+}
+
+.muted {
+  color: #999;
+  text-align: center;
+  padding: 20px;
+}
